@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMI check | IronPulse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">💪 IronPulse</a>
+    <div><a href="list.html">Classes</a><a href="my.html">BMI check</a></div>
+  </nav>
+  <main class="split">
+    <section>
+      <h2>Check your BMI</h2>
+      <form onsubmit="calculate(event)">
+        <input id="height" type="number" placeholder="Height in cm" aria-label="Height in cm" min="1" required>
+        <input id="weight" type="number" placeholder="Weight in kg" aria-label="Weight in kg" min="1" required>
+        <button class="btn">Check</button>
+      </form>
+      <p class="result" id="out" role="status"></p>
+    </section>
+    <section>
+      <h2>Saved</h2>
+      <ul class="list" id="saved"></ul>
+    </section>
+  </main>
+  <footer>IronPulse · Demo website · Photos from Unsplash</footer>
+  <script src="app.js"></script>
+</body>
+</html>
